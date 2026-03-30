@@ -1,0 +1,71 @@
+/*
+Theme Name: My Artist Portfolio
+Theme URI: https://example.com/my-retro-portfolio
+Author: Dionisíaca
+Author URI: https://dionisiaca.computer
+Description: A minimalist, retro-inspired portfolio theme.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: my-artist-portfolio
+*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f6b9f2; 
+    font-family: 'Courier New', Courier, monospace; 
+    color: #000000; 
+    line-height: 1.4;
+    padding: 20px; 
+}
+
+a {
+    color: #000000;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #333333; 
+}
+
+p {
+    margin-bottom: 0.5em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin-top: 1.5em; 
+    margin-bottom: 0.8em; 
+    font-weight: normal; 
+    text-decoration: underline; 
+}
+
+.site-content {
+    max-width: 960px; 
+    margin: 0 auto; 
+    position: relative;
+}
+
+.section-title {
+    font-weight: bold;
+    text-decoration: underline;
+    margin-top: 2em;
+    margin-bottom: 1em;
+}
+
+.has-text-align-center {
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+li {
+    margin-bottom: 0.5em;
+}
